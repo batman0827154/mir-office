@@ -175,6 +175,7 @@
     background:var(--sky-soft);color:var(--sky-deep);
   }
   li.todo .lead{background:#FDF1E1;color:#B98A4B}
+  li.done .lead{background:#E7F4EA;color:#5F9E75}
   .body{flex:1;min-width:0;font-size:13.5px;font-weight:550;line-height:1.5;color:#443A32}
   .body .note{display:block;margin-top:1px;font-size:11.5px;font-weight:500;color:var(--ink-soft);line-height:1.45}
   .time{
@@ -183,6 +184,7 @@
     color:var(--sky-ink);font-size:10.5px;font-weight:700;white-space:nowrap;
   }
   li.todo .time{background:#FDF6EC;border-color:rgba(190,155,105,.2);color:#A9824D}
+  li.done .time{background:#EFF7F1;border-color:rgba(120,170,135,.22);color:#5F8F71}
 
   .weather{
     display:flex;align-items:center;gap:12px;
@@ -230,10 +232,10 @@
       <span class="logo">🩵</span>
       <div>
         <h1>미르 비서실</h1>
-        <p class="updated">최종 업데이트 2026.12.07 10:20</p>
+        <p class="updated">최종 업데이트 2026.12.08 10:00</p>
       </div>
     </div>
-    <div class="dday">도쿄 <b class="js-dday">D-9</b></div>
+    <div class="dday">도쿄 <b class="js-dday">D-8</b></div>
   </header>
 
   <section class="map-card">
@@ -260,7 +262,7 @@
           <h2>도쿄 여행</h2>
           <p class="sub">12/16 ~ 19 · 3박 4일</p>
         </div>
-        <span class="chip js-dday">D-9</span>
+        <span class="chip js-dday">D-8</span>
       </div>
 
       <div class="sec">확정</div>
@@ -296,13 +298,6 @@
         </li>
         <li>
           <span class="lead">✓</span>
-          <span class="body">크리스마스 마켓
-            <span class="note">여자친구는 A그룹 입장 · B그룹 2매는 11/29 환불 접수</span>
-          </span>
-          <span class="time">12/17 12:00</span>
-        </li>
-        <li>
-          <span class="lead">✓</span>
           <span class="body">치이카와 베이커리</span>
           <span class="time">12/18 11:30</span>
         </li>
@@ -315,28 +310,46 @@
         </li>
       </ul>
 
+      <div class="sec">완료 · 바뀐 것</div>
+      <ul class="list">
+        <li class="done">
+          <span class="lead">✓</span>
+          <span class="body">크리스마스 마켓 12/17 티켓 2매 전액 환불
+            <span class="note">수수료 0 · 5,660엔 환불 완료(카드 취소 또는 익월 상계)</span>
+          </span>
+          <span class="time">12/8 완료</span>
+        </li>
+        <li class="done">
+          <span class="lead">✓</span>
+          <span class="body">도쿄 동선 지도 미니앱 만들었어
+            <span class="note">1~4일차 동선 그림 + 구글 지도 한 장 · 4일차 정리는 아직</span>
+          </span>
+          <span class="time">12/8 제작</span>
+        </li>
+      </ul>
+
       <div class="sec">남은 일</div>
       <ul class="list">
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">시부야 치이카와 라멘 豚 예약 여부
-            <span class="note">12/19 매진 · 12/18 13:20 등 일부만 남음 · LivePocket 12/8 00:00 점검</span>
+          <span class="body">치이카와 포켓 팝업 5탄 정리권
+            <span class="note">12/19(토) 세이부 이케부쿠로 본점 · 12/18 19:00 LINE 선착순 · 18:45 알람 걸어 뒀어</span>
           </span>
-          <span class="time">오늘 오전</span>
+          <span class="time">12/18 18:45</span>
         </li>
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">트립닷컴 시부야 스카이 16:40 백업 취소 확인
-            <span class="note">공홈 여권 확인 완료 · 취소 여부 결정</span>
+          <span class="body">치이카와 클리닉 입장 예약
+            <span class="note">12/16~19 입장분 공지 대기 · 지금은 전날 18:00 오픈 방식</span>
           </span>
-          <span class="time">12/7 11:30</span>
+          <span class="time">공지 대기</span>
         </li>
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">알데바란 전화 예약 시간·메뉴 결정
-            <span class="note">웹 예약 불가(전화 전용) · 시간과 버거 메뉴 정하면 예약 진행</span>
+          <span class="body">트립닷컴 시부야 스카이 16:40 백업
+            <span class="note">공홈 16:20 확정 · 무료 취소할지만 정하면 돼</span>
           </span>
-          <span class="time">상의 중</span>
+          <span class="time">결정 대기</span>
         </li>
         <li class="todo">
           <span class="lead">·</span>
@@ -345,10 +358,10 @@
         </li>
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">치이카와 클리닉 입장 예약
-            <span class="note">12/16~19 입장분 공지 대기 · 12/11 이후 방식 미공지(현재는 전날 18:00 오픈)</span>
+          <span class="body">알데바란 전화 예약 시간·메뉴 결정
+            <span class="note">웹 예약 불가(전화 전용) · 시간과 버거 메뉴 정하면 진행</span>
           </span>
-          <span class="time">공지 대기</span>
+          <span class="time">상의 중</span>
         </li>
         <li class="todo">
           <span class="lead">·</span>
@@ -360,9 +373,16 @@
         <li class="todo">
           <span class="lead">·</span>
           <span class="body">짐 배송 예약 (버디파이 vs 에어포터)
-            <span class="note">버디파이 2개 10,200원 · 에어포터 2개 5,500엔 · 세 변 합 160cm 초과는 에어포터</span>
+            <span class="note">버디파이 2개 10,200원 · 에어포터 2개 5,500엔 · 세 변 합 160cm 넘으면 에어포터</span>
           </span>
           <span class="time">12/15 18:00 전</span>
+        </li>
+        <li class="todo">
+          <span class="lead">·</span>
+          <span class="body">동선 지도 4일차 다듬기
+            <span class="note">베이커리 mini 빼고 비에이 방목 낙농장 넣기 · 구글맵 .kml이 더 편한지 비교</span>
+          </span>
+          <span class="time">대기</span>
         </li>
       </ul>
     </article>
@@ -382,45 +402,38 @@
       <ul class="list">
         <li>
           <span class="lead">✓</span>
-          <span class="body">크리스탈 곰돌이 3컷 합본 v2
-            <span class="note">15.6초 1080p · 카메라 고정·이음매 개선 · 4컷 붙이면 21초</span>
+          <span class="body">크리스탈 곰돌이 4컷 v4 공개 업로드
+            <span class="note">18.65초 · 초반 무음·겹침 정리 · youtube.com/shorts/Y-CQEIBQXsM</span>
           </span>
-          <span class="time">오늘 04:00</span>
+          <span class="time">오늘 05:00</span>
         </li>
         <li>
           <span class="lead">✓</span>
-          <span class="body">채널 배너·프사·설명 교체 + AI 라벨 7편 전체 적용
-            <span class="note">화이트 대리석·핑크 젤리 톤 · AI 사용 공개 모두 '예'</span>
-          </span>
-          <span class="time">12/6~7</span>
-        </li>
-        <li>
-          <span class="lead">✓</span>
-          <span class="body">고양이 발바닥 쇼츠 공개 업로드
-            <span class="note">youtube.com/shorts/3s0MefAK5CY · 고정 댓글 완료</span>
+          <span class="body">고양이 발바닥 v4 공개 업로드
+            <span class="note">16.83초 · 새 톤 첫 작품 · youtube.com/shorts/3s0MefAK5CY</span>
           </span>
           <span class="time">12/6</span>
         </li>
         <li>
           <span class="lead">✓</span>
-          <span class="body">베이커리 유리 캔디 1~3단계 통합본 v2
-            <span class="note">웹 캡컷 24.97초 연습 완료</span>
+          <span class="body">쇼츠 전체 AI 라벨 + 채널 단장
+            <span class="note">배너·프사·설명 새 톤 교체 · AI 사용 공개 전부 '예'</span>
+          </span>
+          <span class="time">12/6~7</span>
+        </li>
+        <li>
+          <span class="lead">✓</span>
+          <span class="body">베이커리 유리 캔디 1~3단계
+            <span class="note">24.97초 연습작으로 마무리 · 업로드 안 함</span>
           </span>
           <span class="time">12/5</span>
         </li>
         <li>
-          <span class="lead">✓</span>
-          <span class="body">쇼츠·롱폼 방향 확정
-            <span class="note">쇼츠는 짧은 컷 합본 · 롱폼은 음식 만드는 과정</span>
-          </span>
-          <span class="time">확정</span>
-        </li>
-        <li>
           <span class="lead">▶</span>
-          <span class="body">Listen to this glass crack
-            <span class="note">조회 117회 · 구독자 2명</span>
+          <span class="body">앞으로 방향
+            <span class="note">새 톤 3~4편 쌓은 뒤 기존 영상 정리 · 9:16 풀스크린·글자 없이</span>
           </span>
-          <span class="time">12/1</span>
+          <span class="time">진행 중</span>
         </li>
       </ul>
 
@@ -428,20 +441,22 @@
       <ul class="list">
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">크리스탈 곰돌이 4컷(유리 머리 깨기) → 21초 합본
-            <span class="note">17:46 u/1 리셋 후 생성 · 검수 뒤 업로드 결정</span>
+          <span class="body">Flow 크레딧 리셋되면 다음 ASMR 컷 뽑기
+            <span class="note">u/1 50크레딧 · 아이템은 그때 같이 정하면 돼</span>
           </span>
           <span class="time">오늘 17:46</span>
         </li>
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">화이트 톤 쇼츠 2~3편 쌓은 뒤 기존 5편 비공개 정리</span>
-          <span class="time">진행 중</span>
+          <span class="body">곰돌이 3→4컷 이음매 부드럽게 할지
+            <span class="note">지금은 하드컷 · 0.2초 크로스페이드로 바꿀 수 있어</span>
+          </span>
+          <span class="time">정하면 반영</span>
         </li>
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">Google Flow 무료 신모델 테스트
-            <span class="note">Omni 1.2 · Veo 3.1 Lite 며칠 써 보고 유독 19,800원 판단</span>
+          <span class="body">Google Flow 유료 판단
+            <span class="note">Omni 1.2 Flash·Veo 3.1 Lite 무료로 며칠 더 써 보고 유독 19,800원 결정</span>
           </span>
           <span class="time">진행 중</span>
         </li>
@@ -454,37 +469,51 @@
         <div class="icon">📝</div>
         <div class="title">
           <h2>태오 블로그</h2>
-          <p class="sub">필명 Teo · 일상 기록</p>
+          <p class="sub">필명 Teo · 일상 기록 · 6편 발행</p>
         </div>
         <span class="chip">teologg</span>
       </div>
 
-      <div class="sec">발행 완료 5편</div>
+      <div class="sec">발행 완료</div>
       <ul class="list">
         <li>
           <span class="lead">✓</span>
-          <span class="body">성수 향수공방 닷노트 후기
-            <span class="note">최신 글 · 일상 카테고리</span>
+          <span class="body">도쿄 치이카와 포켓 팝업 &amp; 클리닉 | 12월 중순 LINE 정리권 예약 방법!
+            <span class="note">6번째 글 · 사진 12장 · 태그 10개 · 전체공개·공감 켜짐</span>
+          </span>
+          <span class="time">12/7</span>
+        </li>
+        <li>
+          <span class="lead">✓</span>
+          <span class="body">성수 향수공방 닷노트(.NOTE) 후기
+            <span class="note">5번째 글 · 성수동 데이트 코스</span>
           </span>
           <span class="time">12/1</span>
         </li>
       </ul>
 
-      <div class="sec">체험단 · 미니앱</div>
+      <div class="sec">체험단</div>
       <ul class="list">
         <li>
-          <span class="lead">✓</span>
-          <span class="body">포포몬 · 아싸뷰 가입 및 체험단 신청
-            <span class="note">오아인 12/7 · 샴푸 12/8 · 스피큘 12/11 · 딸기와인 상시 선정</span>
+          <span class="lead">🎉</span>
+          <span class="body">그래믹스 큐티클 닥터 샴푸 첫 당첨
+            <span class="note">498명 신청에 100명 선정 · 12/9 발송 · 12/28까지 리뷰</span>
           </span>
-          <span class="time">12/4~5</span>
+          <span class="time">당첨</span>
         </li>
-        <li>
-          <span class="lead">✓</span>
-          <span class="body">블로그 미니앱 👥 이웃 탭 · 체험단 보드 분리
-            <span class="note">추가한 이웃 17명 · 나를 추가 12명 · 받은 신청 0건</span>
+        <li class="todo">
+          <span class="lead">·</span>
+          <span class="body">아싸뷰 스피큘 5000샷
+            <span class="note">선정 대기 · 도쿄 출국 전에 촬영해야 해</span>
           </span>
-          <span class="time">12/4</span>
+          <span class="time">12/11 18:00</span>
+        </li>
+        <li class="todo">
+          <span class="lead">·</span>
+          <span class="body">포포몬 오름주가 딸기와인
+            <span class="note">상시 선정 · 리뷰 마감 12/16</span>
+          </span>
+          <span class="time">대기</span>
         </li>
       </ul>
 
@@ -492,16 +521,14 @@
       <ul class="list">
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">체험단 발표 확인
-            <span class="note">오아인 12/7 18:00 · 샴푸 12/8 18:00 · 스피큘 12/11 18:00</span>
+          <span class="body">배그 THE SQUAD 10연차 보상 후기
+            <span class="note">12/9 1,000 G-COIN 지급 · 결과 샷 3~4장이면 충분해</span>
           </span>
-          <span class="time">12/7~11</span>
+          <span class="time">12/9~10</span>
         </li>
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">마포 포닐 에그타르트 후기
-            <span class="note">다음 글감</span>
-          </span>
+          <span class="body">마포 포닐 에그타르트 후기</span>
           <span class="time">글감</span>
         </li>
         <li class="todo">
@@ -520,7 +547,7 @@
         <div class="icon">☀️</div>
         <div class="title">
           <h2>오늘 브리핑 &amp; 일정</h2>
-          <p class="sub">2026.12.07 (월) · 영등포구</p>
+          <p class="sub">2026.12.08 (화) · 휴무 · 영등포구</p>
         </div>
         <span class="chip">오늘</span>
       </div>
@@ -528,55 +555,83 @@
       <div class="weather">
         <div class="w-ico">🌧️</div>
         <div class="w-now">
-          <b>비 · 낮 최고 12℃</b>
-          <span>지금 11℃(체감 8℃) · 이슬비 · 오후 14시부터 비</span>
+          <b>비 · 낮 최고 9℃</b>
+          <span>지금 7℃(체감 6℃) · 강수확률 99% · 오후 늦게 그침 · 우산 필수</span>
+          <span>미세먼지 좋음 (PM10 8 · PM2.5 3)</span>
         </div>
         <div class="temps">
-          <span class="hi">12°</span><span class="lo">9°</span>
+          <span class="hi">9°</span><span class="lo">7°</span>
         </div>
       </div>
-      <p style="margin:-6px 0 10px;font-size:11px;color:#7a8aa0;"><a href="https://developer.apple.com/weatherkit/data-source-attribution/" style="color:inherit;">&#xF8FF; Weather</a></p>
+      <p style="margin:-6px 0 10px;font-size:11px;color:#7a8aa0;"><a href="https://developer.apple.com/weatherkit/data-source-attribution/" style="color:inherit;">&#xF8FF; Weather</a> · <a href="https://www.airkorea.or.kr/" style="color:inherit;">AirKorea</a></p>
 
-      <div class="sec">다가오는 일정</div>
+      <div class="sec">오늘 일정</div>
       <ul class="list">
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">영등포본동 주민센터 증명서 수령
-            <span class="note">신분증 · 현금 1,000원 · 접수번호 20261203-37082329</span>
+          <span class="body">바르다정치과 스케일링
+            <span class="note">올해 첫 스케일링이면 본인부담 1만 6~8천 원대 · 신분증 챙겨</span>
+          </span>
+          <span class="time">14:00</span>
+        </li>
+        <li class="todo">
+          <span class="lead">·</span>
+          <span class="body">영등포본동 주민센터 교육비 납입증명서 수령
+            <span class="note">신분증 · 현금 1,000원 · 18시 마감 · 치과 다녀오는 길에</span>
           </span>
           <span class="time">오늘</span>
         </li>
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">시부야 라멘 豚 예약할지 결정
-            <span class="note">12/18 13:20 추천 · 12/17·12/16 저녁도 가능 · 오늘 밤 12시 점검</span>
+          <span class="body">유튜브 Flow 크레딧 리셋 → 다음 컷
+            <span class="note">이번 주 안에 곰돌이 이음매 손볼지도 같이 정하자</span>
           </span>
-          <span class="time">오늘 오전</span>
+          <span class="time">17:46</span>
+        </li>
+      </ul>
+
+      <div class="sec">다가오는 일정</div>
+      <ul class="list">
+        <li class="todo">
+          <span class="lead">·</span>
+          <span class="body">그래믹스 닥터 샴푸 배송</span>
+          <span class="time">12/9</span>
         </li>
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">크리스탈 곰돌이 4컷 생성 → 21초 합본</span>
-          <span class="time">오늘 17:46</span>
-        </li>
-        <li class="todo">
-          <span class="lead">·</span>
-          <span class="body">트립닷컴 시부야 스카이 16:40 백업 취소 확인</span>
-          <span class="time">오늘 11:30</span>
-        </li>
-        <li class="todo">
-          <span class="lead">·</span>
-          <span class="body">리뷰노트 오아인 향수 당첨 확인</span>
-          <span class="time">오늘 18:00</span>
-        </li>
-        <li class="todo">
-          <span class="lead">·</span>
-          <span class="body">대전 곳간집 크리스마스 케이크 예약 오픈</span>
+          <span class="body">대전 곳간집 크리스마스 케이크 예약 오픈
+            <span class="note">네이버 예약 · 18:30에 미리 알려 줄게</span>
+          </span>
           <span class="time">12/10 19:00</span>
         </li>
         <li class="todo">
           <span class="lead">·</span>
-          <span class="body">CGV 둠스데이 12/23 오픈 감시 중</span>
-          <span class="time">2시간마다</span>
+          <span class="body">아싸뷰 스피큘 발표</span>
+          <span class="time">12/11 18:00</span>
+        </li>
+        <li class="todo">
+          <span class="lead">·</span>
+          <span class="body">스카이라이너 구매 · 12/19 귀국편 정리</span>
+          <span class="time">12/13 10:30</span>
+        </li>
+        <li class="todo">
+          <span class="lead">·</span>
+          <span class="body">치이카와야키 마쿠하리 예약 알림</span>
+          <span class="time">12/15 10:05</span>
+        </li>
+        <li class="todo">
+          <span class="lead">·</span>
+          <span class="body">치이카와 포켓 팝업 정리권 알람
+            <span class="note">15분 뒤 19:00 LINE 오픈 · 여권 영문명·얼굴 사진 미리 준비</span>
+          </span>
+          <span class="time">12/18 18:45</span>
+        </li>
+        <li class="todo">
+          <span class="lead">·</span>
+          <span class="body">CGV 영등포 둠스데이
+            <span class="note">SCREENX 2인 2매 예매 확정 · 18:15 시작</span>
+          </span>
+          <span class="time">12/23 18:15</span>
         </li>
       </ul>
       <div style="height:8px"></div>
@@ -627,9 +682,7 @@
     var target = Date.UTC(2026, 11, 16);
     var d = Math.round((target - today) / 86400000);
     var label = d > 0 ? 'D-' + d : (d === 0 ? 'D-DAY' : 'D+' + Math.abs(d));
-    if(label !== 'D-12'){
-      Array.prototype.forEach.call(document.querySelectorAll('.js-dday'), function(el){ el.textContent = label; });
-    }
+    Array.prototype.forEach.call(document.querySelectorAll('.js-dday'), function(el){ el.textContent = label; });
   }catch(e){}
 })();
 </script>
